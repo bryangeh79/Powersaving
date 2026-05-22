@@ -1,0 +1,21 @@
+﻿node_modules/
+dist/
+*.js.map
+*.d.ts
+*.d.ts.map
+data/
+.sentry/
+.flutter-plugins
+.flutter-plugins-dependencies
+.dart_tool/
+.packages
+build/
+*.log
+.env
+.DS_Store
+
+# DB files
+*.db
+*.db-shm
+*.db-wal
+test-*
